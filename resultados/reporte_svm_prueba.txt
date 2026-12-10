@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+   cancrosis       1.00      0.94      0.97        32
+         hlb       0.82      0.93      0.87        29
+mancha_negra       0.84      0.84      0.84        25
+        sana       1.00      0.83      0.91        12
+
+    accuracy                           0.90        98
+   macro avg       0.91      0.89      0.90        98
+weighted avg       0.91      0.90      0.90        98
